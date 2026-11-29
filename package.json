@@ -1,0 +1,11 @@
+{
+  "name": "vectorplane-squad-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Repositorio minimo e descartavel, dedicado a receber PRs reais abertos por squads do VectorPlane durante testes de autonomia governada.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
