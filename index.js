@@ -1,3 +1,4 @@
+// Retorna uma saudação em pt-BR para o nome informado, identificando o sandbox.
 function greet(name) {
   return `Ola, ${name}! Este e o vectorplane-squad-sandbox.`;
 }
